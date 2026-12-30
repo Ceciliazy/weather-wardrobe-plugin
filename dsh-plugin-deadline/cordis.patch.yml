@@ -1,0 +1,4 @@
+- insert:
+    - id: deadline-board
+      name: '@local/dsh-plugin-deadline'
+      config: {}

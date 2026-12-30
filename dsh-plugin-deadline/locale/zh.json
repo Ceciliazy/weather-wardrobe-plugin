@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "截止日看板",
+    "description": "把作业与任务的截止日期记在本机，按剩余天数排序并提醒。四个工具：deadline_add / deadline_list / deadline_done / deadline_remove；数据保存在 ~/.dsh-deadline-board.json，可随时备份；关闭插件不影响已记录的数据。"
+  }
+}

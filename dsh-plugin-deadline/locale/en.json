@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Deadline board",
+    "description": "Keep assignment and task deadlines on this machine, sorted by days left with reminders. Tools: deadline_add / deadline_list / deadline_done / deadline_remove; data lives in ~/.dsh-deadline-board.json and can be backed up; disabling the plugin leaves recorded data in place."
+  }
+}
